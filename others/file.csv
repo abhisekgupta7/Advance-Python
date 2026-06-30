@@ -1,0 +1,119 @@
+Company Name,Description,Website,Region
+Adstrong,"German/Spanish adtech SaaS using Next.js and TypeScript",https://adstrong.com,Europe
+Proshore,"Dutch firm specializing in TypeScript/Next.js for client SaaS",https://proshore.eu,Europe
+Naturaily,"UK/Polish Next.js agency building e-commerce SaaS",https://naturaily.com,Europe
+Deliveroo,"UK-based food delivery SaaS using Next.js",https://deliveroo.co.uk,Europe
+Jobgether,"European remote-first platform hiring Next.js engineers",https://jobgether.com,Europe
+Salala.io,"Cyprus/German electronics SaaS with Next.js stack",https://salala.io,Europe
+LM Studio,"UK/Spain/France AI SaaS using Next.js",https://lmstudio.ai,Europe
+Desenio,"Swedish design SaaS with Vercel/Next.js",https://desenio.com,Europe
+Personio,"German HR SaaS using Vercel ecosystem",https://personio.de,Europe
+N26,"German fintech SaaS with React/Node.js",https://n26.com,Europe
+Flink,"German grocery delivery SaaS",https://flink.com,Europe
+Omio,"German travel SaaS using React",https://omio.com,Europe
+Trade Republic,"German investment SaaS",https://traderepublic.com,Europe
+GetYourGuide,"German travel experiences SaaS",https://getyourguide.com,Europe
+Infarm,"German urban farming SaaS",https://infarm.com,Europe
+Taxfix,"German tax SaaS",https://taxfix.de,Europe
+Clark,"German insurance SaaS",https://clark.de,Europe
+Choco,"German food B2B SaaS",https://choco.com,Europe
+Forto,"German logistics SaaS",https://forto.com,Europe
+Instana,"German monitoring SaaS",https://instana.com,Europe
+HelloFresh,"German meal kit SaaS",https://hellofresh.de,Europe
+Gorillas,"German delivery SaaS",https://gorillas.io,Europe
+Sennder,"German logistics SaaS",https://sennder.com,Europe
+FlixBus,"German travel SaaS",https://flixbus.com,Europe
+Celonis,"German process mining SaaS",https://celonis.com,Europe
+Contentful,"German headless CMS SaaS",https://contentful.com,Europe
+TeamViewer,"German remote access SaaS",https://teamviewer.com,Europe
+SAP Ariba,"German procurement SaaS",https://ariba.com,Europe
+Solarisbank,"German banking-as-service SaaS",https://solarisgroup.com,Europe
+Mambu,"German banking SaaS",https://mambu.com,Europe
+Raisin,"German savings SaaS",https://raisin.com,Europe
+Bitpanda,"Austrian crypto SaaS",https://bitpanda.com,Europe
+Scalable Capital,"German investment SaaS",https://scalable.capital,Europe
+Qonto,"French business banking SaaS",https://qonto.com,Europe
+Payfit,"French HR/payroll SaaS",https://payfit.com,Europe
+Alan,"French health insurance SaaS",https://alan.com,Europe
+Lydia,"French payments SaaS",https://lydia-app.com,Europe
+Back Market,"French refurbished tech SaaS",https://backmarket.com,Europe
+Shift Technology,"French insurance SaaS",https://shift-technology.com,Europe
+Mollie,"Dutch payments SaaS",https://mollie.com,Europe
+MessageBird,"Dutch comms SaaS",https://messagebird.com,Europe
+Adyen,"Dutch payments",https://adyen.com,Europe
+bunq,"Dutch mobile bank SaaS",https://bunq.com,Europe
+Peak,"Dutch analytics SaaS",https://peak.ai,Europe
+Monzo,"UK fintech SaaS",https://monzo.com,Europe
+Revolut,"UK/Lithuanian fintech",https://revolut.com,Europe
+Wise,"UK fintech",https://wise.com,Europe
+Starling Bank,"UK banking SaaS",https://starlingbank.com,Europe
+Graphcore,"UK AI SaaS",https://graphcore.ai,Europe
+Stripe,"SF fintech SaaS for payments",https://stripe.com,USA
+Vercel,"SF deployment platform creators of Next.js",https://vercel.com,USA
+Supabase,"SF open-source Firebase alt",https://supabase.com,USA
+Clerk,"SF auth SaaS for Next.js",https://clerk.com,USA
+Neon,"SF serverless Postgres",https://neon.tech,USA
+HashiCorp,"SF cloud infra SaaS",https://hashicorp.com,USA
+Cruise Critic,"US travel reviews SaaS",https://cruisecritic.com,USA
+Hydrow,"Boston fitness SaaS",https://hydrow.com,USA
+Morning Brew,"NYC newsletter SaaS",https://morningbrew.com,USA
+MotorTrend,"LA auto media SaaS",https://motortrend.com,USA
+Mintlify,"SF docs SaaS",https://mintlify.com,USA
+Fern,"SF API SaaS",https://fern.pm,USA
+PAIGE,"NYC AI pathology SaaS",https://paige.ai,USA
+Helly Hansen,"US outdoor gear SaaS",https://hellyhansen.com,USA
+Devolver Digital,"Austin gaming SaaS",https://devolverdigital.com,USA
+Linear,"SF issue tracking SaaS",https://linear.app,USA
+Cal.com,"SF scheduling SaaS",https://cal.com,USA
+Dub,"SF link shortener SaaS",https://dub.co,USA
+Trigger.dev,"SF background jobs SaaS",https://trigger.dev,USA
+Resend,"SF email SaaS",https://resend.com,USA
+BuildShip,"SF low-code backend",https://buildship.com,USA
+Retool,"SF internal tools SaaS",https://retool.com,USA
+Zapier,"Sunnyvale automation SaaS",https://zapier.com,USA
+Airtable,"SF no-code DB SaaS",https://airtable.com,USA
+Notion,"SF productivity SaaS",https://notion.so,USA
+Figma,"SF design SaaS",https://figma.com,USA
+Intercom,"SF customer messaging SaaS",https://intercom.com,USA
+Twilio,"SF comms SaaS",https://twilio.com,USA
+Auth0,"US auth SaaS",https://auth0.com,USA
+Segment,"SF data SaaS",https://segment.com,USA
+Postman,"SF API SaaS",https://postman.com,USA
+Calendly,"Atlanta scheduling",https://calendly.com,USA
+Brex,"SF fintech",https://brex.com,USA
+Ramp,"NYC spend management SaaS",https://ramp.com,USA
+Deel,"SF HR/payroll",https://deel.com,USA
+Plaid,"SF fintech API",https://plaid.com,USA
+Gusto,"SF payroll SaaS",https://gusto.com,USA
+Rippling,"SF HR SaaS",https://rippling.com,USA
+Carta,"SF cap table SaaS",https://carta.com,USA
+Lattice,"SF performance mgmt SaaS",https://lattice.com,USA
+Greenhouse,"NYC recruiting SaaS",https://greenhouse.io,USA
+HubSpot,"Cambridge CRM SaaS",https://hubspot.com,USA
+Asana,"SF project mgmt",https://asana.com,USA
+Monday.com,"US work OS",https://monday.com,USA
+ClickUp,"SF productivity",https://clickup.com,USA
+GitLab,"SF devops SaaS",https://gitlab.com,USA
+Datadog,"NYC monitoring SaaS",https://datadoghq.com,USA
+Sentry,"SF error tracking",https://sentry.io,USA
+Algolia,"SF search SaaS",https://algolia.com,USA
+Mixpanel,"SF analytics SaaS",https://mixpanel.com,USA
+Kyanon Digital,"Singapore React/Next.js development",https://kyanon.digital,Singapore
+Pagepro,"Singapore full-stack React/Node.js",https://pagepro.co,Singapore
+Verz Design,"Singapore React/Next.js agency",https://verzdesign.com,Singapore
+Vinova SG,"Singapore MEAN/MERN stacks",https://vinova.sg,Singapore
+Afocus,"Singapore custom React/Next.js",https://afocus.com.sg,Singapore
+MobileCoderz,"Singapore React Native/Next.js",https://mobilecoderz.com,Singapore
+WeframeTech,"Singapore Next.js specialists",https://weframetech.com,Singapore
+brandung GmbH,"Berlin AI/Next.js full-stack",https://brandung.de,Germany
+Mindable Health,"Berlin health SaaS Next.js",https://mindablehealth.com,Germany
+Melotech,"Berlin music/audio Next.js",N/A,Germany
+Hostaway,"Germany remote full-stack Next.js",https://hostaway.com,Germany
+Bee Talents,"Poland remote Next.js full-stack",https://beetalents.com,Poland
+RemoteStar,"Poland full-stack Java/React",https://remotestar.io,Poland
+Brainly,"Warsaw edtech SaaS",https://brainly.com,Poland
+Pipedrive,"Polish CRM SaaS",https://pipedrive.com,Poland
+DCX Transform,"Dubai Vercel/Next.js agency",https://dcxtransform.ae,Dubai
+Step2gen,"UAE software React/Node",https://step2gen.com,Dubai
+Concetto Labs,"Kuwait React/Next.js devs",https://concettolabs.com,Kuwait
+Bayzat,"Dubai HR SaaS",https://bayzat.com,Dubai
